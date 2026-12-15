@@ -1,3 +1,15 @@
+# anlutro Laravel Settings
+
+The [settings manager](src/SettingsManager.php) selects a storage implementation. Compare the [database](src/DatabaseSettingStore.php), [JSON](src/JsonSettingStore.php) and [in-memory](src/MemorySettingStore.php) implementations to see how each reads and writes values.
+
+[SaveMiddleware](src/SaveMiddleware.php) is a useful starting point for tracing when changes are persisted. See the upstream notes below for version-specific integration instructions.
+
+## Project origin
+
+This is a fork of [anlutro/laravel-settings](https://github.com/anlutro/laravel-settings). Credit for the original code and examples belongs to the upstream contributors. Follow the upstream project for current releases and support.
+
+---
+
 # Laravel Settings
 
 [![Build Status](https://api.travis-ci.org/anlutro/laravel-settings.svg?branch=master)](https://travis-ci.org/anlutro/laravel-settings)
